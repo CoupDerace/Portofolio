@@ -27,11 +27,4 @@ export const experience = {
       desc: "Mengelola surat masuk dan keluar, termasuk proposal kegiatan kecil sampai acara besar.",
     },
   ],
-  certificates: [
-    "Pelatihan Laravel 2025",
-    "Pelatihan Python 2024",
-    "MOS 2026",
-    "Webinar ICStar Hackathon 2024",
-    "Leadership, Teamwork & Creativity Camp 2025",
-  ],
 };

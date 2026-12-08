@@ -7,5 +7,6 @@ export const navLinks = [
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },
   { label: "Pengalaman", href: "#experience" },
+  { label: "Sertifikat", href: "#certificates" },
   { label: "Kontak", href: "#contact" },
 ];

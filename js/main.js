@@ -4,6 +4,7 @@ import { services } from "./data/services.js";
 import { skills } from "./data/skills.js";
 import { projects } from "./data/projects.js";
 import { experience } from "./data/experience.js";
+import { certificates } from "./data/certificates.js";
 import { contact } from "./data/contact.js";
 import { brand, navLinks } from "./data/navigation.js";
 
@@ -14,10 +15,12 @@ import { renderServices } from "./components/services.js";
 import { renderSkills } from "./components/skills.js";
 import { renderProjects } from "./components/projects.js";
 import { renderExperience } from "./components/experience.js";
+import { renderCertificates } from "./components/certificates.js";
 import { renderContact } from "./components/contact.js";
 import { renderFooter } from "./components/footer.js";
 
 import { initContactForm } from "./services/contactForm.js";
+import { initLightbox } from "./services/lightbox.js";
 
 const mount = (id, html) => {
   document.getElementById(id).innerHTML = html;
@@ -30,8 +33,10 @@ mount("services", renderServices(services));
 mount("skills", renderSkills(skills));
 mount("projects", renderProjects(projects));
 mount("experience", renderExperience(experience));
+mount("certificates", renderCertificates(certificates));
 mount("contact", renderContact(contact));
 mount("footer", renderFooter(brand, navLinks, services, profile));
 
 initNavbar();
 initContactForm(contact.email);
+initLightbox();
