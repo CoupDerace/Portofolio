@@ -1,0 +1,144 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  padding: 56px 24px 72px;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6.4vw, 4.4rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero__role {
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+.hero__tagline {
+  color: var(--muted);
+  max-width: 30rem;
+  margin: 0 0 26px;
+}
+.hero__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hero__status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0 16px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.hero__status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #35d07f;
+  box-shadow: 0 0 8px #35d07f;
+}
+
+.hero__links {
+  display: flex;
+  gap: 20px;
+}
+.hero__links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+.hero__links a:hover {
+  color: var(--accent);
+}
+
+/* Panggung foto */
+.hero__stage {
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.ring {
+  position: absolute;
+  inset: 6%;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 138, 31, 0.25);
+}
+.ring--2 {
+  inset: 16%;
+  border-color: rgba(255, 138, 31, 0.55);
+  border-right-color: transparent;
+  transform: rotate(-30deg);
+}
+
+.photo {
+  position: absolute;
+  inset: 14% 22% 4%;
+  border-radius: 140px 140px 24px 24px;
+  background: linear-gradient(170deg, #232a38, #10141c);
+  background-size: cover;
+  background-position: center;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(18, 21, 29, 0.92);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.chip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.chip--1 {
+  top: 8%;
+  left: 2%;
+}
+.chip--2 {
+  top: 4%;
+  right: 0;
+}
+.chip--3 {
+  bottom: 20%;
+  left: 0;
+}
+.chip--4 {
+  bottom: 12%;
+  right: 0;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero__stage {
+    max-width: 360px;
+  }
+}
