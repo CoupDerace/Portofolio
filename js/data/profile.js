@@ -8,4 +8,10 @@ export const profile = {
   email: "turtusibae@gmail.com",
   whatsapp: "https://wa.me/6289525340303",
   github: "https://github.com/CoupDerace",
+
+  // Isi dengan path foto, misal "assets/images/foto.jpg". Kosongkan untuk placeholder.
+  photo: "",
+
+  // Label yang melayang di sekitar foto
+  techChips: ["Flutter", "Figma", "Supabase", "WordPress"],
 };
