@@ -95,6 +95,27 @@
   text-align: center;
   color: var(--muted);
   font-size: 0.8rem;
+  overflow: hidden;
+}
+
+.photo__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top; /* utamakan bagian kepala */
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.photo__img.is-active {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo__img {
+    transition: none;
+  }
 }
 
 .chip {
@@ -140,5 +161,114 @@
   }
   .hero__stage {
     max-width: 360px;
+  }
+}
+
+/* ===== Animasi panggung hero ===== */
+
+/* Muncul saat halaman dibuka */
+.hero__stage {
+  animation: stage-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Lingkaran luar berputar + titik yang mengorbit */
+.ring {
+  animation: spin 40s linear infinite;
+}
+.ring::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 14px var(--accent);
+}
+
+/* Busur dalam berputar ke arah sebaliknya */
+.ring--2 {
+  animation: spin-back 24s linear infinite;
+}
+.ring--2::after {
+  display: none; /* titik hanya di lingkaran luar */
+}
+
+/* Bingkai foto bergoyang halus */
+.photo {
+  animation: float-soft 7s ease-in-out infinite alternate;
+}
+
+/* Label melayang, tiap label beda tempo */
+.chip {
+  animation: float 5s ease-in-out infinite alternate;
+}
+.chip--1 {
+  animation-duration: 5s;
+  animation-delay: 0s;
+}
+.chip--2 {
+  animation-duration: 6s;
+  animation-delay: -1.5s;
+}
+.chip--3 {
+  animation-duration: 5.5s;
+  animation-delay: -3s;
+}
+.chip--4 {
+  animation-duration: 6.5s;
+  animation-delay: -4.5s;
+}
+
+@keyframes stage-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes spin-back {
+  from {
+    transform: rotate(-30deg);
+  }
+  to {
+    transform: rotate(-390deg);
+  }
+}
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-12px);
+  }
+}
+@keyframes float-soft {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+/* Hormati pengguna yang mematikan animasi di perangkatnya */
+@media (prefers-reduced-motion: reduce) {
+  .hero__stage,
+  .ring,
+  .ring--2,
+  .photo,
+  .chip {
+    animation: none;
   }
 }

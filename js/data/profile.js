@@ -10,7 +10,9 @@ export const profile = {
   github: "https://github.com/CoupDerace",
 
   // Isi dengan path foto, misal "assets/images/foto.jpg". Kosongkan untuk placeholder.
-  photo: "",
+  // Daftar foto hero. Satu foto = diam, dua atau lebih = bergantian.
+  photos: ["assets/images/hero.png", "assets/images/foto-2.jpg"],
+  photoInterval: 3000, // jeda ganti foto, dalam milidetik
 
   // Label yang melayang di sekitar foto
   techChips: ["Flutter", "Figma", "Supabase", "WordPress"],

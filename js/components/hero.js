@@ -1,6 +1,19 @@
+function renderPhotos(photos) {
+  if (!photos || photos.length === 0) {
+    return `<div class="photo">Foto kamu<br>di sini</div>`;
+  }
+
+  const imgs = photos
+    .map(
+      (src, i) =>
+        `<img class="photo__img${i === 0 ? " is-active" : ""}" src="${src}" alt="">`,
+    )
+    .join("");
+
+  return `<div class="photo">${imgs}</div>`;
+}
+
 export function renderHero(p) {
-  const photoStyle = p.photo ? `style="background-image:url('${p.photo}')"` : "";
-  const photoText = p.photo ? "" : "Foto kamu<br>di sini";
   const chips = p.techChips
     .map((c, i) => `<div class="chip chip--${i + 1}">${c}</div>`)
     .join("");
@@ -26,7 +39,7 @@ export function renderHero(p) {
     <div class="hero__stage" aria-hidden="true">
       <div class="ring"></div>
       <div class="ring ring--2"></div>
-      <div class="photo" ${photoStyle}>${photoText}</div>
+      ${renderPhotos(p.photos)}
       ${chips}
     </div>`;
 }

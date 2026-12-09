@@ -21,6 +21,9 @@ import { renderFooter } from "./components/footer.js";
 
 import { initContactForm } from "./services/contactForm.js";
 import { initLightbox } from "./services/lightbox.js";
+import { initReveal } from "./services/reveal.js";
+import { initScrollEffects } from "./services/scrollEffects.js";
+import { initPhotoSlider } from "./services/photoSlider.js";
 
 const mount = (id, html) => {
   document.getElementById(id).innerHTML = html;
@@ -40,3 +43,6 @@ mount("footer", renderFooter(brand, navLinks, services, profile));
 initNavbar();
 initContactForm(contact.email);
 initLightbox();
+initReveal();
+initScrollEffects();
+initPhotoSlider(profile.photoInterval);
