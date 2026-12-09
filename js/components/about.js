@@ -18,6 +18,9 @@ export function renderAbout(a) {
 
     <div class="about__side">
       <div class="card info">${info}</div>
-      <div class="signature">${a.signature}</div>
+      <div class="about__map">
+        <canvas id="world-map" aria-hidden="true"></canvas>
+        <div class="signature">${a.signature}</div>
+      </div>
     </div>`;
 }

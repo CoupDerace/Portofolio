@@ -98,3 +98,12 @@ h3 {
     scroll-behavior: auto;
   }
 }
+
+/* Cegah elemen yang terlalu lebar memperlebar seluruh halaman */
+html,
+body {
+  max-width: 100%;
+}
+body {
+  overflow-x: clip;
+}

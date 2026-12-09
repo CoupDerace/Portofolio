@@ -66,3 +66,30 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.about__side {
+  min-width: 0;
+}
+
+.about__map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 46 / 17.8;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.about__map canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+}
+
+.about__map .signature {
+  position: absolute;
+  left: 4px;
+  bottom: 0;
+  top: auto;
+  margin: 0;
+}

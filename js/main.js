@@ -24,6 +24,7 @@ import { initLightbox } from "./services/lightbox.js";
 import { initReveal } from "./services/reveal.js";
 import { initScrollEffects } from "./services/scrollEffects.js";
 import { initPhotoSlider } from "./services/photoSlider.js";
+import { initWorldMap } from "./services/worldMap.js";
 
 const mount = (id, html) => {
   document.getElementById(id).innerHTML = html;
@@ -46,3 +47,4 @@ initLightbox();
 initReveal();
 initScrollEffects();
 initPhotoSlider(profile.photoInterval);
+initWorldMap();
