@@ -76,7 +76,7 @@
   width: 100%;
   aspect-ratio: 46 / 17.8;
   margin-top: 6px;
-  overflow: hidden;
+  margin-bottom: 56px; /* ruang kosong untuk tanda tangan di bawah peta */
 }
 
 .about__map canvas {
@@ -86,10 +86,10 @@
   display: block;
 }
 
-.about__map .signature {
-  position: absolute;
-  left: 4px;
-  bottom: 0;
-  top: auto;
-  margin: 0;
+.about__map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 46 / 17.8;
+  margin-top: 6px;
+  margin-bottom: 56px; /* ruang kosong untuk tanda tangan di bawah peta */
 }

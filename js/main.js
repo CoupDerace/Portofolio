@@ -25,6 +25,7 @@ import { initReveal } from "./services/reveal.js";
 import { initScrollEffects } from "./services/scrollEffects.js";
 import { initPhotoSlider } from "./services/photoSlider.js";
 import { initWorldMap } from "./services/worldMap.js";
+import { initProjectModal } from "./services/projectModal.js";
 
 const mount = (id, html) => {
   document.getElementById(id).innerHTML = html;
@@ -48,3 +49,4 @@ initReveal();
 initScrollEffects();
 initPhotoSlider(profile.photoInterval);
 initWorldMap();
+initProjectModal(projects.items);

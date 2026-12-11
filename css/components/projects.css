@@ -86,3 +86,27 @@
     grid-template-columns: 1fr;
   }
 }
+
+.project {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  padding: 0;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+.project:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project__more {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--accent);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
