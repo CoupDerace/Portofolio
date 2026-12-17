@@ -5,12 +5,23 @@ export function renderSkills(s) {
       <div class="skill-group">
         <b>${g.title}</b>
         <span>${g.items}</span>
-      </div>`
+      </div>`,
     )
     .join("");
 
   const tiles = s.tiles
-    .map((t) => `<div class="tile" data-badge="${t.badge}">${t.name}</div>`)
+    .map((t) => {
+      // "src" (opsional) dipakai kalau kamu menyimpan logonya sendiri di folder assets
+      const src = t.src || `${s.iconBase}${t.icon}`;
+      return `
+      <div class="tile">
+        <span class="tile__icon" data-badge="${t.badge}">
+          <img src="${src}" alt="" width="44" height="44" loading="lazy"
+               onerror="this.parentElement.classList.add('is-fallback');this.remove()">
+        </span>
+        <span>${t.name}</span>
+      </div>`;
+    })
     .join("");
 
   return `

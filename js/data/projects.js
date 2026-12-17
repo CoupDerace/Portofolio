@@ -44,7 +44,7 @@ export const projects = {
       year: "2026",
       role: "Proyek mandiri",
       tags: ["Flutter", "Dart", "Supabase", "Figma"],
-      image: "",
+      image: "assets/images/projects/eMoney&eCommerce/cover.jpg",
       detail:
         "Aplikasi e-commerce Android dengan e-wallet sederhana yang terintegrasi langsung, dibangun dengan Flutter, Dart, dan Supabase. Antarmukanya dirancang di Figma sebelum diimplementasikan.",
       features: [
@@ -52,7 +52,32 @@ export const projects = {
         "E-wallet sederhana yang terintegrasi langsung",
         "Rancangan antarmuka di Figma sebelum implementasi",
       ],
-      gallery: [],
+      gallery: [
+        {
+          src: "assets/images/projects/eMoney&eCommerce/1.jpg",
+          caption: "Halaman beranda",
+        },
+        {
+          src: "assets/images/projects/eMoney&eCommerce/2.jpg",
+          caption: "Halaman detail produk",
+        },
+        {
+          src: "assets/images/projects/eMoney&eCommerce/3.jpg",
+          caption: "Halaman e-wallet",
+        },
+        {
+          src: "assets/images/projects/eMoney&eCommerce/4.jpg",
+          caption: "Halaman e-wallet",
+        },
+        {
+          src: "assets/images/projects/eMoney&eCommerce/5.jpg",
+          caption: "Halaman e-wallet",
+        },
+        {
+          src: "assets/images/projects/eMoney&eCommerce/6.jpg",
+          caption: "Halaman e-wallet",
+        },
+      ],
       docs: [],
       links: [],
     },
